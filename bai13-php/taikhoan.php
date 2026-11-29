@@ -38,7 +38,7 @@
 </head>
 
 <body>
-    <a style="color: black;" href="index.php?page_layout=themtaikhoan">TÀI KHOẢN</a>
+    <a style="display: inline-block; color: black; background-color: aquamarine; margin-bottom: 20px" href="index.php?page_layout=themtaikhoan">TÀI KHOẢN</a>
     <?php
     include 'connect.php';
 

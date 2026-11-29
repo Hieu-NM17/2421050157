@@ -40,7 +40,7 @@
     <header>
         <nav>
             <ul>
-                <li><a href="index.php?page_layout=trangchu">Trang chủ</a></li>
+                <li><a href="trangchu.php">Trang chủ</a></li>
                 <li><a href="index.php?page_layout=taikhoan">Tài khoản</a></li>
                 <li><a href="index.php?page_layout=danhmuc">Danh mục</a></li>
                 <li><a href="index.php?page_layout=phim">Phim</a></li>
