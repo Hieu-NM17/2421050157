@@ -228,10 +228,6 @@ $result = mysqli_query($conn, $sql);
 
     <script>
         var danhSachPhim = <?php echo json_encode($danhSachPhim); ?>;
-
-        
-
-
         function showTrailer(filmId) {
 
             var selectedFilm = null;
@@ -269,9 +265,6 @@ $result = mysqli_query($conn, $sql);
             }
 
             document.querySelector('.film__title').innerHTML = selectedFilm.ten_phim
-
-
-
         }
     </script>
 </body>
