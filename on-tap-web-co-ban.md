@@ -220,7 +220,7 @@ function kiemTraForm() {
 
 ### 4.1. Tạo Database & Bảng
 ```sql
-CREATE DATABASE IF NOT EXISTS quan_ly_phim;
+CREATE DATABASE IF NOT EXISTS quan_ly_phim CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE quan_ly_phim;
 
 CREATE TABLE the_loai (
