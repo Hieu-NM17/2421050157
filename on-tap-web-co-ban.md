@@ -238,7 +238,21 @@ CREATE TABLE phim (
 );
 ```
 
-### 4.2. Các câu lệnh CRUD trong SQL
+### 4.2. Thay đổi cấu trúc bảng (`ALTER TABLE`)
+- **Thêm cột mới**:
+```sql
+ALTER TABLE phim ADD quoc_gia VARCHAR(100);
+```
+- **Sửa kiểu dữ liệu / ràng buộc của cột**:
+```sql
+ALTER TABLE phim MODIFY COLUMN quoc_gia VARCHAR(150) NOT NULL;
+```
+- **Xóa cột**:
+```sql
+ALTER TABLE phim DROP COLUMN quoc_gia;
+```
+
+### 4.3. Các câu lệnh CRUD trong SQL
 - **SELECT (Lấy dữ liệu)**:
 ```sql
 SELECT * FROM phim;
